@@ -32,6 +32,8 @@ faqs = {
     "What are the college timings?": "College timings are from 9 AM to 4 PM.",
     "Where is the library?": "The library is located on the first floor.",
     "When do exams start?": "Please check the official examination timetable.",
+    "How long can I keep a borrowed book?": "Please check with the librarian for the book return period.",
+    "When should I return my library book?": "Please check the due date provided by the library.",
     "How can I contact the college?": "You can contact the college office during working hours.",
     "How do I pay my fees?": "You can get fee payment details from the accounts section.",
     "Where is the principal office?": "The principal's office is in the administrative block.",
